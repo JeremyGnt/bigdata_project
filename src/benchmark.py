@@ -30,7 +30,11 @@ def benchmark(silver, output, repeats):
                 options = "FORMAT CSV, HEADER" if kind == "csv" else "FORMAT PARQUET, COMPRESSION ZSTD"
                 export(conn, materialize, path, options)
             queries = {
-                "csv": "read_csv(?, header=true, types={'slot_utc': 'TIMESTAMP'})",
+                "csv": (
+                    "read_csv(?, auto_detect=false, header=true, delim=',', "
+                    "columns={'beacon_id':'VARCHAR', 'sector':'VARCHAR', "
+                    "'slot_utc':'TIMESTAMP', 'peak':'VARCHAR', 'acoustic_test':'VARCHAR'})"
+                ),
                 "parquet": "read_parquet(?)",
             }
             cutoff = START + timedelta(days=DAYS * factor // 2)
