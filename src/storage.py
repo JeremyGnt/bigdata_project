@@ -37,7 +37,8 @@ def client():
         raise ValueError("Onyxia did not provide AWS_S3_ENDPOINT; set the course S3 endpoint.")
     if "://" not in endpoint:
         endpoint = "https://" + endpoint
-    return boto3.client(
+    session = boto3.Session(profile_name=os.getenv("S3_PROFILE"))
+    return session.client(
         "s3", endpoint_url=endpoint,
         config=Config(
             s3={"addressing_style": "path"},
