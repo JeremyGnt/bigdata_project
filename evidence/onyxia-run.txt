@@ -1,0 +1,11 @@
+[2026-12-10T10:44:09+01:00] [user-j-gonnet-ece] [bronze s3] s3://user-j-gonnet-ece/audible-crossings/bronze/v1/events.csv SHA-256=c14f847bea05617eeaf2849d5688539d0dcffcea5470e83efefe364095c72b61
+[2026-12-10T10:44:09+01:00] [user-j-gonnet-ece] [bronze s3] s3://user-j-gonnet-ece/audible-crossings/bronze/v1/sites.csv SHA-256=d014b5811d341ad353fed8f18733228e2721be0ab9e45f863dbc188f167cc988
+[2026-12-10T10:44:10+01:00] [user-j-gonnet-ece] [bronze] DuckDB 1.4.4, rows=24204, sites=36; host=vscode-pyspark-899562-0
+[2026-12-10T10:44:10+01:00] [user-j-gonnet-ece] [silver] scheduled=24192, observed=23738, missing=454, retransmissions=106, quarantine=360
+[2026-12-10T10:44:10+01:00] [user-j-gonnet-ece] [silver] quarantine={"conflicting_slot": 96, "invalid_acoustic_test": 86, "invalid_slot": 87, "unknown_beacon": 91}
+[2026-12-10T10:44:10+01:00] [user-j-gonnet-ece] [gold] priorities={'inspect_beacon': 3, 'routine': 68, 'telemetry_gap': 1}
+[2026-12-10T10:44:10+01:00] [user-j-gonnet-ece] [gold] B019 evening inspect_beacon: 45/110 mute, 110/112 observed
+[2026-12-10T10:44:10+01:00] [user-j-gonnet-ece] [gold] B007 morning inspect_beacon: 28/109 mute, 109/112 observed
+[2026-12-10T10:44:10+01:00] [user-j-gonnet-ece] [gold] B033 morning inspect_beacon: 22/110 mute, 110/112 observed
+[2026-12-10T10:44:10+01:00] [user-j-gonnet-ece] [gold] B024 evening telemetry_gap: 21/82 mute, 82/112 observed
+[2026-12-10T10:44:12+01:00] [user-j-gonnet-ece] [verify] PASS: independent Python implementation matched all 72 gold rows.

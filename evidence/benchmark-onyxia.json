@@ -1,0 +1,36 @@
+{
+  "repeats": 7,
+  "threads": 2,
+  "scales": {
+    "1": {
+      "rows": 24192,
+      "same_query_result": true,
+      "mute_observations_in_second_half": 148,
+      "formats": {
+        "csv": {
+          "bytes": 1075403,
+          "median_ms": 26.28
+        },
+        "parquet": {
+          "bytes": 7624,
+          "median_ms": 4.64
+        }
+      }
+    },
+    "100": {
+      "rows": 2419200,
+      "same_query_result": true,
+      "mute_observations_in_second_half": 14400,
+      "formats": {
+        "csv": {
+          "bytes": 107535845,
+          "median_ms": 1192.6
+        },
+        "parquet": {
+          "bytes": 600253,
+          "median_ms": 16.62
+        }
+      }
+    }
+  }
+}

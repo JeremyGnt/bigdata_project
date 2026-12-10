@@ -1,0 +1,4 @@
+Contrôle du CSV Gold relu depuis le bucket Onyxia le 10 décembre 2026.
+Objet : s3://user-j-gonnet-ece/audible-crossings/processed/20261210T094410Z/peak-priority.csv
+SHA-256 de l'objet téléchargé et du fichier exporté par le pod : 3445725afeb686338bad76cf2ccbaee496a483bb8b10c0d4400aaeac45748b12
+Le vérificateur Python a confirmé les 72 lignes Gold à partir des deux CSV Bronze.

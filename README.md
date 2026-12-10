@@ -8,7 +8,7 @@
 
 **Problème** — Quels carrefours fictifs faut-il inspecter aux heures de pointe, et où faut-il d’abord rétablir la télémétrie ? Un test reçu indiquant une balise muette et un créneau sans remontée déclenchent des actions différentes.
 
-**S3** — Bucket `$BUCKET`, par défaut `$KUBERNETES_NAMESPACE`. Brut sous `s3://$BUCKET/audible-crossings/bronze/v1/`. Sorties Silver, Gold et qualité sous `s3://$BUCKET/audible-crossings/processed/$RUN/`.
+**S3** — Bucket `user-j-gonnet-ece`. Bruts sous `audible-crossings/bronze/v1/`. Exécution du groupe sous `audible-crossings/processed/20261210T094410Z/`, avec `peak-priority.parquet` et sa version CSV à la racine du préfixe.
 
 **Reproduction sur Onyxia**
 
@@ -33,3 +33,4 @@ python src/benchmark.py --bucket "$BUCKET" --run "$RUN" --out local/benchmark.js
 
 **Reprise** — Relancer `upload` avec les mêmes CSV est sans effet sur les objets existants. En cas d’`ExpiredToken`, renouveler le profil S3 depuis Onyxia. Après un échec, générer un nouveau `RUN` et relancer `run`. Le marqueur `_SUCCESS.json` identifie une sortie complète et vérifiée. Le dataset final est `gold/peak-priority.parquet`, également disponible en CSV.
 
+**Exécution vérifiée** — Si le SDK refuse les identifiants, suivre le [parcours Onyxia par le portail](evidence/README.md#reproduction-via-le-portail-onyxia) utilisé par le groupe. [Rapport PDF](Rapport-Big-Data-Gr10.pdf).
